@@ -2,7 +2,7 @@ import { Text, View, StyleSheet } from "react-native";
 import { Link } from 'expo-router';
 
 export default function Notes() {
-  return(
+  return (
     <View style={styles.container}>
       <Text style={styles.text}>N O T E S</Text> 
     </View>
