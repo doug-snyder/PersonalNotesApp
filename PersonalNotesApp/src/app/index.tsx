@@ -5,8 +5,7 @@ export default function Index() {
   return (
     <View style={styles.container}>
       <Text>Personal Notes App</Text>
-      <Text>---------</Text>
-      <Link href="/notes" style={styles.link}>Go to NOTES</Link> 
+      <Text>---------</Text> 
     </View>
   );
 }
