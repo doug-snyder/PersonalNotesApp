@@ -41,6 +41,3 @@ yarn-error.*
 # generated native folders
 /ios
 /android
-
-
-package-lock.json
